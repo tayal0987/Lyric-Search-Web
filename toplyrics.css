@@ -1,0 +1,476 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Rajdhani:wght@300;400;500;600;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #000000;
+    
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    width: 100%;
+    background-color: #000000;
+    color: white;
+    position:absolute;
+    top: 0;
+    z-index: 1000;
+    padding: 0 20px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+#nav h6{
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #fff; 
+    position: relative;
+    top: 10px;
+    font-family: "josefin sans";
+}
+#nav button  {
+    background-color: #fff; /* Set background color to white for the "Log in" link */
+    color: #000; /* Set text color to black for better contrast */
+    padding: 5px 10px; /* Add padding for better visibility */
+    border-radius: 20px; /* Add border radius for a rounded look */
+    width: 80px;
+    font-weight: bold;
+}
+#nav a:hover{
+    color: orangered;
+
+}
+#nav #sign :hover{
+    text-decoration: none;
+}
+
+.logo img {
+    position: relative;
+    top: 20px;
+    height: 50px;
+    border-radius: 100%;
+    margin-right: 10px;
+}
+
+.logo span {
+    position: relative;
+    bottom: 12px;
+    left: 10px;
+    font-weight: bold;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    font-family: "josefin sans";
+}
+
+.logo .lyric{
+    color: orangered;
+
+}
+
+#nav {
+    display: flex;
+    gap: 20px;
+}
+
+#nav a {
+    font-size: 17px;
+    text-decoration: none;
+    color: black;
+    
+}
+
+#nav #sign{
+    color: white;
+    background-color: black;
+    margin: -7px 0px;
+    padding: 7px 14px 27px 13px;
+    height: 25px;
+    border-radius: 25px;
+    
+}
+#search input{
+    color: black;
+    font-size: 15px;
+    padding: 13px 35px;
+    width: 150%;
+    position: relative;
+    left: 65px;
+    bottom: 25px;
+    background-color: rgb(238, 238, 238);
+    border: none;
+    border-radius: 4px;
+}
+ .navbar .img{
+    z-index: 1;
+    height: 17px;
+    position: relative;
+    top: 10px;
+    left: 20px;
+ }
+ 
+ .top-container {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 20px;
+    margin-bottom: 100px; /* Adjust this margin to control the spacing between top boxes and footer */
+}
+
+.top2 {
+    text-align: center;
+    background-color: rgb(188, 219, 186);
+    position: relative;
+    top: 100px;
+    height: 1060px;
+    width: 48%;
+    padding: 25px 50px ;
+    border-radius: 10px;
+    box-shadow: 3px 3px 25px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+    
+}
+.top2 p{
+    color: rgb(131, 129, 129);
+    font-size: 20px;
+}
+#one{
+    position: relative;
+    bottom: 15px;
+}
+.top2 li{
+   
+    list-style: none;
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    
+}
+
+.top2 li span{
+    font-size: 16px;
+    color:  rgb(131, 129, 129);
+}
+
+.top2 li img{
+    height: 55px;
+    width:55px;
+    margin-left: 25px;
+    border-radius: 2px;
+}
+
+.top2 li h4{
+    margin-left: 20px;
+    font-weight: 540;
+    text-align: left;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.top2 li h4:hover{
+    color: orangered;
+    text-decoration: underline;
+
+}
+.top2 li .singer{
+    font-size: 14px;
+    color: gray;
+    font-weight: 100;
+    padding-top: 4px;    
+}
+.top2 li .singer:hover{
+   text-decoration: underline;
+
+}
+
+.top2 li #img{
+    height: 20px;
+    width: 20px;
+    position: absolute;
+    left: 90%;
+    cursor: pointer;
+
+}
+.top2 li #img:hover{
+    height: 25px;
+    width: 25px;
+
+}
+.top1,top2 hr{
+    color: #000000;
+}
+
+/*  */
+.top1 {
+    text-align: center;
+    background-color: rgb(176, 204, 226);
+    position: relative;
+    top: 100px;
+    height: 1060px;
+    width: 48%;
+    padding: 25px 50px ;
+    border-radius: 10px;
+    box-shadow: 3px 3px 25px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+}
+.top1 p{
+    color: rgb(131, 129, 129);
+    font-size: 20px;
+}
+#one{
+    position: relative;
+    bottom: 15px;
+}
+.top1 li{
+   
+    list-style: none;
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    
+}
+
+.top1 li span{
+    font-size: 16px;
+    color:  rgb(131, 129, 129);
+}
+
+.top1 li img{
+    height: 55px;
+    width:55px;
+    margin-left: 25px;
+    border-radius: 2px;
+}
+
+.top1 li h4{
+    margin-left: 20px;
+    font-weight: 540;
+    text-align: left;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.top1 li h4:hover{
+    color: orangered;
+    text-decoration: underline;
+
+}
+.top1 li .singer{
+    font-size: 14px;
+    color: gray;
+    font-weight: 100;
+    padding-top: 4px;    
+}
+.top1 li .singer:hover{
+   text-decoration: underline;
+
+}
+
+.top1 li #img{
+    height: 20px;
+    width: 20px;
+    position: absolute;
+    left: 90%;
+    cursor: pointer;
+
+}
+.top1 li #img:hover{
+    height: 25px;
+    width: 25px;
+
+}
+/*  */
+
+/* .buttons{
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    background-color: red;
+    color: black;
+    align-items: center;
+    width: 100%;
+    height: 10%;
+    justify-content: center;
+}
+
+.random-track,
+.prev-track,
+.playpause-track,
+.next-track,
+.repeat-track{
+    padding: 12px;
+}
+
+.volume{
+    position: fixed;
+    bottom: 0;
+    font-size: 10px;
+    left: 58%;
+    bottom: 4%;
+} */
+
+
+
+.footer{
+    background-color: #000000; 
+    color: #ffffff;
+    margin-bottom: 50px;
+    width: 100%;
+    height: 600px;
+}
+
+/* .footer-section {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 45px;
+   
+} */
+
+.footer img{
+    position: relative;
+    border-radius: 100%;
+    top: 340px;
+    left: 11%;
+    height: 40px;
+    
+
+}
+.footer span{
+    color: black;
+    position: relative;
+    font-family: arial, sans-serif;
+    left: 175px;
+    top: 330px;
+    font-weight: bold;
+    font-size: 30px;
+   
+}
+.footer .lyric{
+    color: rgb(255, 255, 255);
+}
+.footer .linker{
+    color: rgb(255, 255, 255);
+}
+
+.footer #img2 img{
+    height: 60px;
+    position: relative;
+    top: 350px;
+    padding: 0px 8px;
+}
+.footer ul{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin: 200px;
+    left: 150px;
+    font-family: arial, sans-serif;
+
+}
+
+.footer ul li {
+    padding: 8px 0px;
+    text-decoration: none;
+    list-style: none;
+    
+    
+}
+.footer ul li a{
+    text-decoration: none;
+    color: grey;
+    
+    
+}
+#company{
+    padding: 0px 85px;
+}
+
+
+#products{
+    padding: 0px 85px;
+}
+
+#community{
+    padding: 0px 85px;
+}
+
+#sel1{
+    position: relative;
+    top: 380px;
+    left: 175px;
+    padding: 4px 15px;
+    
+}
+.static {
+    position: fixed;
+    bottom: 0px;
+    background-color: white;
+    box-shadow: 0px 0px 13px 0px grey;
+    width: 1550px;
+    padding: 0px 25px;
+    height: 80px;
+    font-family: arial, sans-serif;
+    padding-bottom: 5px;
+    
+}
+
+.static h2{
+    color: rgb(77, 76, 76);
+    position: relative;
+    top: 10px;
+}
+#cookie p{
+    position: relative;
+    top: 15px;
+    color:#4d4d4d;
+    font-size: 1.1rem;
+}
+
+
+#manage{
+    float: right;
+    position: relative;
+    bottom: 20px;
+    right: 30px;
+
+    
+
+}
+#manage a:hover{
+    color:  rgb(252, 184, 160);
+}
+
+#manage button:hover{
+    background-color: rgb(252, 184, 160);
+    
+
+}
+#manage a{
+    color: orangered;
+    position: relative;
+    right: 12px;
+    
+    
+    
+}
+
+#manage button{
+    background-color: orangered;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    
+
+}
+

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <title>LyricLinker - Your Melodic Gateway</title>
+</head>
+
+<body>
+    <div class="background-images" id="backgroundImages">
+        <img src="https://ideogram.ai/api/images/direct/84JnCMNdTxS-fBQxe1HSIA.png" alt="Image 1" class="active">
+        <img src="https://ideogram.ai/api/images/direct/c_V9WEPjT3eoxBNQXNzq2w.jpg" alt="Image 2">
+        <img src="https://ideogram.ai/api/images/direct/krdZhuTrQHe7-4K9aCEtSA.jpg" alt="Image 3">
+        <img src="https://ideogram.ai/api/images/direct/DYTsophsTVSmNg4xv9YspA.jpg" alt="Image 4">
+        <img src="https://ideogram.ai/api/images/direct/VQsD00ghSSSc5pT_dE5_UQ.jpg" alt="Images 5">
+        <img src="https://ideogram.ai/api/images/direct/dDDWDKQTSb-IDhHkNYk0gw.jpg" alt="">
+        <img src="https://ideogram.ai/api/images/direct/8hsRhv8GRXOM5UeaTIp_qA.jpg" alt="">
+        <!-- Add more images as needed -->
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/logo.png"alt="LYRICLINKER">
+            <span class="lyric">Lyric</span><span class="linker">Linker</span>
+
+        </div>
+        <div id="nav">
+            <a href="#"><H6>Home</H6></a>
+            <a href="/toplyrics.html"><H6>Top Songs</H6></a>
+            <a href="/about_us.html"><h6>About Us</H6></a>
+            <a id="sign" href="/login.html"><button>Login</button></a>
+        </div>
+    </nav>
+
+
+    <div class="slogan">
+    <div class="enhance">
+        Enhancing the experience of music worldwide.
+    </div>
+
+        <!-- searching line -->
+        <div class="shine">
+            <pre>It's a place where all searches end!
+           
+    We have a large, legal, every day growing universe of lyrics 
+      where stars of all genres and ages shine.</pre>
+        </div>
+    </div>
+
+
+    <!-- search button and operations -->
+    <form action="" id="form" autocomplete="off">
+
+        <div class="search">
+            <div class="icons"></div>
+            <div class="input">
+                <input type="text" placeholder="Search song for lyrics" id="search">
+            </div>
+            <span class="clear" onclick="document.getElementById('search').value = ''"></span>
+        </div>
+        <br>
+        <!-- display result -->
+        <div class="result" id="result">
+            <p>Result will be displayed here....</p>
+        </div>
+
+        </form>
+        <script>
+            const icons = document.querySelector('.icons');
+            const search = document.querySelector('.search');
+            icons.onclick = function () {
+                search.classList.toggle('active')
+            }
+        </script>
+        
+        <br>
+        <br>
+
+        <div class="mehnat">
+            <img src="/images/LYRICLINKER.png" alt="">
+            </div>
+<br>
+<br>
+<br>
+        <div class="page-content">
+            <h2>We work with world-renowned businesses from the music industry to bring your favorite music to life.
+            </h2>
+        </div>
+
+        <div class="apps">
+            <img src="/images/apps.png" alt="">
+        </div>
+    
+
+        <div class="art">
+            <br>
+            <h1>«---TOP ARTISTS---»</h1>
+        <div class="pic">
+            <div class="songs">
+                <img src="https://a10.gaanacdn.com/gn_img/artists/Dk9KNk23Bx/k9KNqJJbBx/size_l_1638898900.webp" alt="">
+            
+                <h4>Arijit Singh</h4>
+                <p>Artist</p>
+            </div>
+            <div class="songs">
+                <img src="https://tse4.mm.bing.net/th?id=OIP.ADTIGGOYhhHkGGbjPOkZ2wHaJB&pid=Api&P=0&h=180" alt="">
+
+                <h4>Diljit Dosanjh</h4>
+                <p>Artist</p>
+            </div>
+            <div class="songs">
+                <img src="https://tse3.mm.bing.net/th?id=OIP.0mNM1VgA2xXgxdF2NcQ4hgHaFj&pid=Api&P=0&h=180" alt="">
+
+                <h4>Pritam</h4>
+                <p>Artist</p>
+            </div>
+            <div class="songs">
+                <img src="https://tse3.mm.bing.net/th?id=OIP.oaSUbQHRfcwcGecL5nyTygHaJl&pid=Api&P=0&h=180" alt="">
+
+                <h4>Selena Gomez</h4>
+                <p>Artist</p>
+            </div>
+
+            <div class="songs">
+                <img src="https://tse3.mm.bing.net/th?id=OIP.reVAWwvQ8mjIHHoY2CLpvgHaLH&pid=Api&P=0&h=180" alt="">
+
+                <h4>Dua Lipa</h4>
+                <p>Artist</p>
+            </div>
+            <div class="songs">
+                <img src="https://tse4.mm.bing.net/th?id=OIP.MtpAWkYq9eLSvJlO5x6G9QHaKQ&pid=Api&P=0&h=180" alt="">
+
+                <h4>Charlie Puth</h4>
+                <p>Artist</p>
+            </div>
+
+            <div class="songs">
+                <img src="https://charts-static.billboard.com/img/2009/04/drake-04g-180x180.jpg" alt="">
+
+                <h4>Drake</h4>
+                <p>Artist</p>
+            </div>
+            <div class="songs">
+                <img src="https://charts-static.billboard.com/img/2006/12/beyonce-000-artist-chart-cci-180x180.jpg" alt="">
+
+                <h4>Beyonce</h4>
+                <p>Artist</p>
+            </div>
+            <div class="songs">
+                <img src="https://tse3.mm.bing.net/th?id=OIP.EV8EDb3X2OK3PpExVCQZgAHaFj&pid=Api&P=0&h=180" alt="">
+
+                <h4>One Direction</h4>
+                <p>Artists</p>
+            </div>
+            <div class="songs">
+                <img src="https://charts-static.billboard.com/img/2006/12/taylor-swift-9sy-artistchart-ko8-180x180.jpg" alt="">
+
+                <h4>Taylor Swift</h4>
+                <p>Artist</p>
+            </div>
+            
+        </div>
+        <br>
+        </div>
+    </div>
+
+        <footer>
+
+            <div class="footer">
+                <img src="/images/logo.png"alt="LYRICLINKER">
+                <!-- <img src="https://cdn-icons-png.flaticon.com/128/11305/11305485.png"> -->
+                <span class="lyric">Lyric</span><span class="linker">Linker</span>
+
+                <div id="img2">
+                    <!-- <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/AmazonWebservices_Logo.svg/1200px-AmazonWebservices_Logo.svg.png" -->
+                        <!-- alt=""> -->
+                </div>
+                <!-- <select name="Lang" id="sel1">
+                    <option>English</option>
+                    <option>Espanol</option>
+                    <option>Italiano</option>
+                    <option>Deutsch</option>
+                    <option>Francais</option>
+                    <option>Portugues</option>
+                    <option>Brasileiro</option>
+                </select> -->
+                <ul>
+                    <div id="company">
+                        <h3>Company</h3>
+
+                        <li><a href="">About us</a></li>
+                        <li><a href="">People</a></li>
+                        <li><a href="">Press</a></li>
+                        <li><a href="">Contact</a></li>
+                        <li><a href="">Blog</a></li>
+                    </div>
+                    <div id="products">
+                        <h3>Products</h3>
+
+                        <li><a href="">For Music Creators</a></li>
+                        <li><a href="">For Publishers</a></li>
+                        <li><a href="">For Patners</a></li>
+                        <li><a href="">For the Community</a></li>
+                        <li><a href="">Podcast Transcriptions</a></li>
+                    </div>
+                    <div id="community">
+                        <h3>Community</h3>
+
+                        <li><a href="">Overview</a></li>
+                        <li><a href="">Guidelines</a></li>
+                        <li><a href="">Become a Curator</a></li>
+                        <li><a href="">Help Center</a></li>
+                        <li><a href="">Ask the Community</a></li>
+                        <li><a href="">Community Blog</a></li>
+                    </div>
+                </ul>
+
+
+
+                <div class="static">
+                    <div id="cookie">
+                        <h2>C is for Cookie🍪</h2>
+                        <p>By clicking Accept All", you agree to the storing of cookies on your device to enhance site
+                            navigation, analyze site usage, and assist in our marketing efforts.</p>
+                    </div>
+                    <div id="manage">
+
+                        <a href="">Manage cookies</a>
+                        <button>Accept All</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </footer>
+        <script src="https://apis.google.com/js/api.js"></script>
+        <script src="api_app.js"></script>
+
+</body>
+
+</html>

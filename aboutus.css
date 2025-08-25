@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'josefin sans', sans-serif;
+}
+body {
+
+  margin-top: 70px;
+  
+}
+.navbar {
+  font-family: "josefin sans";
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  width: 100%;
+  background-color:black;
+  color: #ffffff;
+  position: absolute;
+  top: 0;
+  z-index: 1000;
+  padding: 0 20px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+#nav h6{
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #fff; 
+  position: relative;
+  top: 10px;
+  font-family: "josefin sans";
+}
+
+#nav a:hover{
+  color: orangered;
+
+}
+#nav button  {
+  background-color: #fff; /* Set background color to white for the "Log in" link */
+  color: #000; /* Set text color to black for better contrast */
+  padding: 5px 10px; /* Add padding for better visibility */
+  border-radius: 20px; /* Add border radius for a rounded look */
+  width: 80px;
+  font-weight: bold;
+}
+#nav #sign :hover{
+  text-decoration: none;
+}
+
+.logo img {
+  position: relative;
+  top: 2px;
+  border-radius: 100%;
+  height: 50px;
+}
+
+.navbar span {
+  position: relative;
+  bottom: 12px;
+  left: 10px;
+  font-weight: bold;
+  font-size: 30px;
+  color: rgb(255, 255, 255);
+  font-family: "josefin sans";
+}
+
+.logo .lyric{
+  color: rgb(234, 71, 71);
+
+}
+
+#nav {
+  display: flex;
+  gap: 20px;
+}
+
+#nav a {
+  font-size: 17px;
+  text-decoration: none;
+  color: black;
+  
+}
+
+#nav #sign{
+  color: white;
+  background-color: black;
+  margin: -7px 0px;
+  padding: 7px 14px 27px 13px;
+  height: 25px;
+  border-radius: 25px;
+  
+}
+
+.about-us{
+  height: 100vh;
+  width: 100%;
+  padding: 90px 0;
+  background: #000000;
+  color: #ffffff;
+}
+.pic{
+  height: 500px;
+  width: 650px;
+  margin-right: auto;
+  margin-top: 20px;
+  border-radius: 100px;
+  box-shadow:0 2px 5px rgba(255, 255, 255, 0.5);
+}
+.about{
+  width: 1130px;
+  max-width: 85%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.text{
+  width: 540px;
+  margin-left: 30px;
+}
+.text h2{
+  font-size: 70px;
+  font-weight: 600;
+  margin-bottom: 10px;
+
+}
+.text h5{
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+span{
+  color: #4070f4;
+}
+.text p{
+  font-size: 18px;
+  line-height: 25px;
+  letter-spacing: 1px;
+}
+.data{
+  margin-top: 30px;
+}
+.hire{
+  font-size: 18px;
+  background: #238e46;
+  color: #fff;
+  text-decoration: none;
+  border: none;
+  padding: 8px 25px;
+  border-radius: 6px;
+  transition: 0.5s;
+}
+.hire:hover{
+  background: #000;
+  border: 1px solid #4070f4;
+}
